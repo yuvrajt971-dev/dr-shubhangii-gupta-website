@@ -1,0 +1,1025 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Shubhangii Gupta | Shree Shree Ji Charitable Trust Dental Clinic</title>
+    <style>
+        /* Modern Reset & CSS Variables */
+        :root {
+            --primary: #0f4c5c;
+            --primary-light: #136f63;
+            --accent: #2a9d8f;
+            --accent-soft: #e8f5f3;
+            --secondary: #e9c46a;
+            --text-dark: #1f2937;
+            --text-muted: #4b5563;
+            --bg-light: #f8fafc;
+            --white: #ffffff;
+            --shadow-sm: 0 2px 4px rgba(0,0,0,0.05);
+            --shadow-md: 0 4px 12px rgba(0,0,0,0.08);
+            --shadow-lg: 0 10px 25px rgba(15, 76, 92, 0.12);
+            --radius: 12px;
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            color: var(--text-dark);
+            background-color: var(--bg-light);
+            line-height: 1.6;
+        }
+
+        /* Container & Grid Utilities */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .section-padding {
+            padding: 80px 0;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 40px;
+            align-items: center;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .grid-4 {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+        }
+
+        /* Typography */
+        h1, h2, h3, h4 {
+            color: var(--primary);
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        h1 { font-size: 2.8rem; }
+        h2 { font-size: 2.2rem; margin-bottom: 16px; }
+        h3 { font-size: 1.4rem; margin-bottom: 12px; }
+
+        .section-subtitle {
+            color: var(--accent);
+            text-transform: uppercase;
+            font-size: 0.875rem;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            margin-bottom: 8px;
+            display: block;
+        }
+
+        .lead-text {
+            font-size: 1.125rem;
+            color: var(--text-muted);
+            margin-bottom: 24px;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 14px 28px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1rem;
+            text-decoration: none;
+            transition: var(--transition);
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-primary {
+            background-color: var(--primary-light);
+            color: var(--white);
+            box-shadow: 0 4px 14px rgba(19, 111, 99, 0.3);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--primary);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(15, 76, 92, 0.4);
+        }
+
+        .btn-outline {
+            border: 2px solid var(--primary-light);
+            color: var(--primary-light);
+            background: transparent;
+        }
+
+        .btn-outline:hover {
+            background-color: var(--primary-light);
+            color: var(--white);
+            transform: translateY(-2px);
+        }
+
+        /* Header & Navigation */
+        header {
+            background-color: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: var(--shadow-sm);
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 80px;
+        }
+
+        .brand-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+        }
+
+        .brand-icon {
+            width: 44px;
+            height: 44px;
+            background: var(--accent-soft);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary-light);
+        }
+
+        .brand-text {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .brand-name {
+            font-weight: 800;
+            font-size: 1.15rem;
+            color: var(--primary);
+            line-height: 1.1;
+        }
+
+        .brand-sub {
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 32px;
+            list-style: none;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-light);
+        }
+
+        /* Top Bar */
+        .top-bar {
+            background: var(--primary);
+            color: var(--white);
+            font-size: 0.85rem;
+            padding: 8px 0;
+        }
+
+        .top-bar-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .top-info {
+            display: flex;
+            gap: 24px;
+        }
+
+        .top-info-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #e8f5f3 0%, #f8fafc 100%);
+            padding: 90px 0 70px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -100px;
+            right: -100px;
+            width: 400px;
+            height: 400px;
+            border-radius: 50%;
+            background: rgba(42, 157, 143, 0.08);
+            z-index: 0;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--white);
+            padding: 6px 16px;
+            border-radius: 30px;
+            font-size: 0.875rem;
+            font-weight: 600;
+            color: var(--primary-light);
+            box-shadow: var(--shadow-sm);
+            margin-bottom: 20px;
+            border: 1px solid rgba(19, 111, 99, 0.15);
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 16px;
+            margin-top: 32px;
+            flex-wrap: wrap;
+        }
+
+        .hero-card {
+            background: var(--white);
+            border-radius: var(--radius);
+            padding: 32px;
+            box-shadow: var(--shadow-lg);
+            border: 1px solid rgba(0,0,0,0.04);
+            position: relative;
+        }
+
+        .trust-badge {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            padding: 20px;
+            background: var(--accent-soft);
+            border-radius: var(--radius);
+            margin-top: 24px;
+            border-left: 4px solid var(--accent);
+        }
+
+        .trust-badge-text h4 {
+            font-size: 1rem;
+            color: var(--primary);
+        }
+
+        .trust-badge-text p {
+            font-size: 0.875rem;
+            color: var(--text-muted);
+        }
+
+        /* Stats Section */
+        .stats-bar {
+            background: var(--white);
+            margin-top: -40px;
+            position: relative;
+            z-index: 10;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-md);
+            padding: 30px;
+            border: 1px solid rgba(0,0,0,0.05);
+        }
+
+        .stat-item {
+            text-align: center;
+            border-right: 1px solid #e2e8f0;
+        }
+
+        .stat-item:last-child {
+            border-right: none;
+        }
+
+        .stat-number {
+            font-size: 2.2rem;
+            font-weight: 800;
+            color: var(--primary-light);
+            line-height: 1;
+            margin-bottom: 6px;
+        }
+
+        .stat-label {
+            font-size: 0.875rem;
+            color: var(--text-muted);
+            font-weight: 500;
+        }
+
+        /* About Section */
+        .about-card {
+            background: var(--white);
+            border-radius: var(--radius);
+            padding: 40px;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid #f1f5f9;
+        }
+
+        .feature-list {
+            list-style: none;
+            margin: 24px 0;
+        }
+
+        .feature-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            margin-bottom: 12px;
+            color: var(--text-dark);
+        }
+
+        .feature-list svg {
+            flex-shrink: 0;
+            color: var(--accent);
+            margin-top: 3px;
+        }
+
+        /* Services Section */
+        .services-section {
+            background: var(--bg-light);
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 650px;
+            margin: 0 auto 50px;
+        }
+
+        .service-card {
+            background: var(--white);
+            padding: 32px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-sm);
+            border: 1px solid #e2e8f0;
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-md);
+            border-color: var(--accent);
+        }
+
+        .service-icon {
+            width: 56px;
+            height: 56px;
+            background: var(--accent-soft);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary-light);
+            margin-bottom: 20px;
+        }
+
+        .service-card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            flex-grow: 1;
+        }
+
+        .service-tag {
+            display: inline-block;
+            margin-top: 16px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            color: var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* Charitable Mission Banner */
+        .mission-banner {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            color: var(--white);
+            border-radius: var(--radius);
+            padding: 50px;
+            margin: 60px 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .mission-banner h2 {
+            color: var(--white);
+        }
+
+        .mission-banner p {
+            color: rgba(255,255,255,0.9);
+            font-size: 1.1rem;
+            margin-bottom: 24px;
+        }
+
+        /* Values Grid */
+        .value-card {
+            background: var(--white);
+            padding: 24px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-sm);
+            text-align: center;
+        }
+
+        .value-icon {
+            margin: 0 auto 16px;
+            width: 48px;
+            height: 48px;
+            background: var(--accent-soft);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary-light);
+        }
+
+        /* Contact Section */
+        .contact-section {
+            background: var(--white);
+        }
+
+        .contact-box {
+            background: var(--bg-light);
+            padding: 40px;
+            border-radius: var(--radius);
+            border: 1px solid #e2e8f0;
+        }
+
+        .contact-info-list {
+            margin-top: 24px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .contact-info-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+        }
+
+        .contact-icon-bg {
+            width: 40px;
+            height: 40px;
+            background: var(--accent-soft);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary-light);
+            flex-shrink: 0;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            color: var(--text-dark);
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 12px 16px;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: var(--transition);
+            background: var(--white);
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--primary-light);
+            box-shadow: 0 0 0 3px rgba(19, 111, 99, 0.15);
+        }
+
+        textarea.form-control {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary);
+            color: var(--white);
+            padding: 60px 0 30px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-brand h3 {
+            color: var(--white);
+            font-size: 1.4rem;
+            margin-bottom: 12px;
+        }
+
+        .footer-brand p {
+            color: rgba(255,255,255,0.7);
+            font-size: 0.95rem;
+            max-width: 400px;
+        }
+
+        .footer-title {
+            color: var(--white);
+            font-size: 1.1rem;
+            margin-bottom: 16px;
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links a {
+            color: rgba(255,255,255,0.7);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .footer-links a:hover {
+            color: var(--white);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 24px;
+            text-align: center;
+            color: rgba(255,255,255,0.6);
+            font-size: 0.875rem;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 968px) {
+            h1 { font-size: 2.2rem; }
+            h2 { font-size: 1.8rem; }
+            .grid-2, .grid-3, .grid-4 {
+                grid-template-columns: 1fr;
+            }
+            .stats-bar .grid-4 {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 20px;
+            }
+            .stat-item {
+                border-right: none;
+                border-bottom: 1px solid #e2e8f0;
+                padding-bottom: 12px;
+            }
+            .stat-item:last-child {
+                border-bottom: none;
+            }
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+            .nav-links {
+                display: none; /* Mobile menu simplified */
+            }
+            .top-bar-content {
+                flex-direction: column;
+                gap: 8px;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-content">
+            <div class="top-info">
+                <div class="top-info-item">
+                    <svg width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    <span>Mon - Sat: 9:00 AM - 7:00 PM | Sun: Emergency Only</span>
+                </div>
+                <div class="top-info-item">
+                    <svg width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h32a2 2 0 012 2v2a2 2 0 01-2 2H5a2 2 0 01-2-2V5z"></path></svg>
+                    <span>Registered Charitable Trust Clinic</span>
+                </div>
+            </div>
+            <div class="top-info-item">
+                <svg width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.280a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                <span>Helpline / Booking: +91 98765 43210</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="container navbar">
+            <a href="#" class="brand-logo">
+                <div class="brand-icon">
+                    <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
+                </div>
+                <div class="brand-text">
+                    <span class="brand-name">Dr. Shubhangii Gupta</span>
+                    <span class="brand-sub">Shree Shree Ji Charitable Trust Dental Clinic</span>
+                </div>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#mission">Trust Mission</a></li>
+                <li><a href="#contact">Contact & Location</a></li>
+            </ul>
+            <a href="#contact" class="btn btn-primary">Book Consultation</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="grid-2 hero-content">
+                <div>
+                    <div class="hero-tag">
+                        <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                        Quality Care for Every Smile
+                    </div>
+                    <h1>Compassionate & Accessible Dental Care for All</h1>
+                    <p class="lead-text" style="margin-top: 16px;">
+                        Led by <strong>Dr. Shubhangii Gupta</strong>, <strong>Shree Shree Ji Charitable Trust Dental Clinic</strong> is committed to bringing modern, hygienic, and affordable oral health services to every section of society.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary">
+                            <span>Book an Appointment</span>
+                            <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                        </a>
+                        <a href="#services" class="btn btn-outline">Explore Treatments</a>
+                    </div>
+                </div>
+
+                <div class="hero-card">
+                    <h3>Dr. Shubhangii Gupta</h3>
+                    <p style="color: var(--accent); font-weight: 600; margin-bottom: 12px;">Chief Dental Surgeon & Managing Trustee</p>
+                    <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 20px;">
+                        Providing state-of-the-art dental treatments with warmth, strict clinical hygiene, and a charitable heart to ensure no one suffers from untreated dental pain.
+                    </p>
+
+                    <div class="trust-badge">
+                        <svg width="32" height="32" fill="none" stroke="var(--accent)" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                        <div class="trust-badge-text">
+                            <h4>Charitable & Affordable</h4>
+                            <p>Subsidized & concessional care driven by altruistic mission.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Statistics -->
+    <div class="container">
+        <div class="stats-bar">
+            <div class="grid-4">
+                <div class="stat-item">
+                    <div class="stat-number">10,000+</div>
+                    <div class="stat-label">Patients Treated</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label">Sterilization & Safety</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">50+</div>
+                    <div class="stat-label">Free Oral Camps</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">Affordable</div>
+                    <div class="stat-label">Trust Concessional Rates</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="section-padding">
+        <div class="container">
+            <div class="grid-2">
+                <div class="about-card">
+                    <span class="section-subtitle">About Our Clinic</span>
+                    <h2>Dedicated to Oral Health & Community Wellbeing</h2>
+                    <p class="lead-text">
+                        <strong>Shree Shree Ji Charitable Trust Dental Clinic</strong> was established with a singular objective: to eliminate health disparities in oral healthcare.
+                    </p>
+                    <p style="color: var(--text-muted); margin-bottom: 16px;">
+                        Under the expert guidance of <strong>Dr. Shubhangii Gupta</strong>, our facility combines modern dental technologies with gentle, patient-first clinical methods. We believe that top-tier dental treatments should not be a privilege, but a basic right for every individual.
+                    </p>
+                    <ul class="feature-list">
+                        <li>
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                            <span>Advanced Diagnostic Equipment & Digital X-Rays</span>
+                        </li>
+                        <li>
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                            <span>Strict Multi-Stage Autoclave Sterilization Protocols</span>
+                        </li>
+                        <li>
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                            <span>Charitable Rates & Fee Concessions for Underprivileged Families</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <span class="section-subtitle">Leadership & Vision</span>
+                    <h2>Meet Dr. Shubhangii Gupta</h2>
+                    <p style="color: var(--text-muted); margin-bottom: 20px;">
+                        Dr. Shubhangii Gupta is a highly compassionate and skilled dental surgeon. Her vision is to create an empathetic, pain-free environment where patients receive comprehensive dental counseling alongside modern clinical treatments.
+                    </p>
+
+                    <div style="background: var(--white); padding: 24px; border-radius: var(--radius); border-left: 4px solid var(--primary-light); box-shadow: var(--shadow-sm);">
+                        <p style="font-style: italic; color: var(--text-dark); margin-bottom: 12px;">
+                            "Healthy smiles shouldn't depend on wealth. Our clinic strives to serve every patient with equal dignity, affection, and clinical excellence."
+                        </p>
+                        <strong style="color: var(--primary); display: block;">— Dr. Shubhangii Gupta</strong>
+                        <span style="font-size: 0.85rem; color: var(--text-muted);">Shree Shree Ji Charitable Trust Dental Clinic</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section-padding services-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Comprehensive Dental Care</span>
+                <h2>Our Services & Expertise</h2>
+                <p class="lead-text">
+                    From preventative check-ups to complex restorative treatments, Dr. Shubhangii Gupta offers complete oral health solutions at accessible charitable rates.
+                </p>
+            </div>
+
+            <div class="grid-3">
+                <!-- Service 1 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </div>
+                    <h3>Preventive Dental Examination</h3>
+                    <p>Routine dental checkups, ultrasonic scaling, teeth cleaning, and early decay detection to maintain lifelong oral health.</p>
+                    <span class="service-tag">Preventive Care</span>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"></path></svg>
+                    </div>
+                    <h3>Root Canal Treatment (RCT)</h3>
+                    <p>Painless, modern rotary root canal therapies designed to save infected or severely decayed teeth quickly and comfortably.</p>
+                    <span class="service-tag">Endodontics</span>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.121 14.121L19 19m-7-7l7-7m-7 7l-2.879 2.879M12 12L9.121 9.121m0 0L4 4m5.121 5.121L4 14.121"></path></svg>
+                    </div>
+                    <h3>Painless Extractions & Oral Surgery</h3>
+                    <p>Gentle and safe extractions for non-restorable teeth and problematic wisdom teeth under strict aseptic conditions.</p>
+                    <span class="service-tag">Surgical Care</span>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z"></path></svg>
+                    </div>
+                    <h3>Tooth Restorations & Fillings</h3>
+                    <p>Tooth-colored composite fillings and restorations to restore function and aesthetic look after cavity removal.</p>
+                    <span class="service-tag">Restorative</span>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </div>
+                    <h3>Crowns, Bridges & Dentures</h3>
+                    <p>High-quality ceramic crowns, fixed dental bridges, and complete or partial dentures tailored for comfortable chewing and confidence.</p>
+                    <span class="service-tag">Prosthodontics</span>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                    </div>
+                    <h3>Pediatric & Senior Dental Care</h3>
+                    <p>Specialized, empathetic care tailored specifically for children and elderly individuals with patient guidance and oral education.</p>
+                    <span class="service-tag">Community Care</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Charitable Mission Banner -->
+    <section id="mission" class="section-padding" style="padding-top: 0;">
+        <div class="container">
+            <div class="mission-banner">
+                <span style="text-transform: uppercase; font-size: 0.85rem; font-weight: 700; letter-spacing: 1px; opacity: 0.9;">Trust & Service Mission</span>
+                <h2 style="margin-top: 8px;">Shree Shree Ji Charitable Trust Commitment</h2>
+                <p>
+                    We actively organize community outreach programs, free dental screening camps in underserved neighborhoods, and subsidized treatment options to make dental well-being universally accessible.
+                </p>
+                <a href="#contact" class="btn" style="background: var(--white); color: var(--primary); font-weight: 700;">Connect With Our Clinic</a>
+            </div>
+
+            <!-- Core Values -->
+            <div class="grid-3">
+                <div class="value-card">
+                    <div class="value-icon">
+                        <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path></svg>
+                    </div>
+                    <h3>Compassion First</h3>
+                    <p style="color: var(--text-muted); font-size: 0.9rem;">Every patient is greeted with kindness, respect, and utmost medical dedication.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">
+                        <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path></svg>
+                    </div>
+                    <h3>Highest Hygiene</h3>
+                    <p style="color: var(--text-muted); font-size: 0.9rem;">Strict sterilization methods and sanitized operatories for 100% patient safety.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">
+                        <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2zm7-5a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                    </div>
+                    <h3>Transparent Charges</h3>
+                    <p style="color: var(--text-muted); font-size: 0.9rem;">Affordable, clear, and charitable fee structures with no hidden expenses.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Booking Section -->
+    <section id="contact" class="section-padding contact-section">
+        <div class="container">
+            <div class="grid-2">
+                <div>
+                    <span class="section-subtitle">Get In Touch</span>
+                    <h2>Visit Us or Book a Dental Consultation</h2>
+                    <p class="lead-text">
+                        Reach out to Dr. Shubhangii Gupta at Shree Shree Ji Charitable Trust Dental Clinic today. We are here to help you achieve a healthy, comfortable smile.
+                    </p>
+
+                    <div class="contact-info-list">
+                        <div class="contact-info-item">
+                            <div class="contact-icon-bg">
+                                <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            </div>
+                            <div>
+                                <h4 style="font-size: 1rem;">Clinic Location</h4>
+                                <p style="color: var(--text-muted); font-size: 0.95rem;">Shree Shree Ji Charitable Trust Dental Clinic Premises,<br>Main Road, City Center</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-item">
+                            <div class="contact-icon-bg">
+                                <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.280a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                            </div>
+                            <div>
+                                <h4 style="font-size: 1rem;">Phone & WhatsApp</h4>
+                                <p style="color: var(--text-muted); font-size: 0.95rem;">+91 98765 43210 / +91 011 2345 6789</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-item">
+                            <div class="contact-icon-bg">
+                                <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            </div>
+                            <div>
+                                <h4 style="font-size: 1rem;">OPD Timings</h4>
+                                <p style="color: var(--text-muted); font-size: 0.95rem;">Morning: 9:00 AM – 1:00 PM<br>Evening: 4:30 PM – 7:30 PM (Sunday Closed)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form Card -->
+                <div class="contact-box">
+                    <h3 style="margin-bottom: 20px;">Request an Appointment</h3>
+                    <form onsubmit="event.preventDefault(); alert('Thank you for contacting Dr. Shubhangii Gupta at Shree Shree Ji Charitable Trust Dental Clinic. We will reach out to confirm your appointment.');">
+                        <div class="form-group">
+                            <label class="form-label">Full Name</label>
+                            <input type="text" class="form-control" placeholder="e.g. Rahul Sharma" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Phone Number</label>
+                            <input type="tel" class="form-control" placeholder="+91 XXXXX XXXXX" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Service Required</label>
+                            <select class="form-control" required>
+                                <option value="">Select Treatment / Consultation</option>
+                                <option>General Checkup & Consultation</option>
+                                <option>Teeth Cleaning / Scaling</option>
+                                <option>Root Canal Treatment</option>
+                                <option>Tooth Extraction</option>
+                                <option>Dental Fillings</option>
+                                <option>Other Dental Inquiry</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Preferred Date & Message</label>
+                            <textarea class="form-control" placeholder="Mention your preferred day, time or describe any pain/symptom..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Appointment Request</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>Dr. Shubhangii Gupta</h3>
+                    <p style="margin-bottom: 12px;">Shree Shree Ji Charitable Trust Dental Clinic</p>
+                    <p>Dedicated to delivering accessible, compassionate, and high-quality oral healthcare to all sections of society through non-profit trust initiatives.</p>
+                </div>
+                <div>
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Home Page</a></li>
+                        <li><a href="#about">About Dr. Shubhangii Gupta</a></li>
+                        <li><a href="#services">Dental Treatments</a></li>
+                        <li><a href="#mission">Charitable Mission</a></li>
+                        <li><a href="#contact">Book Consultation</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">Trust Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#services">Preventive Checkups</a></li>
+                        <li><a href="#services">Rotary Root Canal</a></li>
+                        <li><a href="#services">Painless Extractions</a></li>
+                        <li><a href="#services">Community Health Camps</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; Shree Shree Ji Charitable Trust Dental Clinic. All Rights Reserved. Lead Surgeon: Dr. Shubhangii Gupta.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
